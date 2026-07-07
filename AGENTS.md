@@ -1,7 +1,7 @@
 # Agent guide
 
-App: **nimble-cedar-652** at https://nimble-cedar-652.vibekit.bot
-Repo: template/blank | Port: 4142
+App: **spy-nimble-cedar-652** at https://nimble-cedar-652.vibekit.bot
+Repo: spyc0/nimble-cedar-652 | Port: 4142
 
 ## NEVER (these break the product)
 - **NEVER point the user at localhost / `npm start`** — only **https://nimble-cedar-652.vibekit.bot**. They have no terminal.
